@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "heavendimension:crimson_capital_island",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 66,
+    "separation": 54,
+    "salt": 1101102
+  }
+}

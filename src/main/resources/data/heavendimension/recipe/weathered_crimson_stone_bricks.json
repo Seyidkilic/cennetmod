@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "heavendimension:crimson_stone_bricks"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "result": {
+    "id": "heavendimension:weathered_crimson_stone_bricks",
+    "count": 1
+  }
+}

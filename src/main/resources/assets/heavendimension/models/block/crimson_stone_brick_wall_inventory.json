@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "heavendimension:block/crimson_stone_bricks"
+  }
+}

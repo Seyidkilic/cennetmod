@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "heavendimension:block/heaven_grass_top",
+    "bottom": "heavendimension:block/heaven_dirt",
+    "side": "heavendimension:block/heaven_grass_side",
+    "particle": "heavendimension:block/heaven_grass_side"
+  }
+}

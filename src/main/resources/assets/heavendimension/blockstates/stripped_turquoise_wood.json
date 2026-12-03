@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "heavendimension:block/stripped_turquoise_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "heavendimension:block/stripped_turquoise_wood"
+    },
+    "axis=z": {
+      "model": "heavendimension:block/stripped_turquoise_wood",
+      "x": 90
+    }
+  }
+}

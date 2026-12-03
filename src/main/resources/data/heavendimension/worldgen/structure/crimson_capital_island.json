@@ -1,0 +1,7 @@
+{
+  "type": "heavendimension:crimson_capital_island",
+  "biomes": "heavendimension:heaven_meadow",
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

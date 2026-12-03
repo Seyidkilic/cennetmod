@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "heavendimension:block/crimson_tower_lamp_off"
+    },
+    "lit=true": {
+      "model": "heavendimension:block/crimson_tower_lamp_on"
+    }
+  }
+}

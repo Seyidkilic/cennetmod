@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "heavendimension:turquoise_planks"
+    }
+  },
+  "result": {
+    "id": "heavendimension:turquoise_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "heavendimension:block/turquoise_pressure_plate"
+    },
+    "powered=true": {
+      "model": "heavendimension:block/turquoise_pressure_plate_down"
+    }
+  }
+}

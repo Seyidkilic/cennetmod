@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "heavendimension:turquoise_logs"
+    }
+  ],
+  "result": {
+    "id": "heavendimension:turquoise_planks",
+    "count": 4
+  }
+}

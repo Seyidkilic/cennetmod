@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "heavendimension:turquoise_log",
+    "heavendimension:turquoise_planks",
+    "heavendimension:turquoise_stairs",
+    "heavendimension:turquoise_slab",
+    "heavendimension:turquoise_fence",
+    "heavendimension:turquoise_fence_gate",
+    "heavendimension:turquoise_wood",
+    "heavendimension:stripped_turquoise_log",
+    "heavendimension:stripped_turquoise_wood",
+    "heavendimension:turquoise_door",
+    "heavendimension:turquoise_trapdoor",
+    "heavendimension:turquoise_pressure_plate",
+    "heavendimension:turquoise_button",
+    "heavendimension:turquoise_sign",
+    "heavendimension:turquoise_wall_sign",
+    "heavendimension:turquoise_hanging_sign",
+    "heavendimension:turquoise_wall_hanging_sign",
+    "heavendimension:gilded_heaven_planks"
+  ]
+}

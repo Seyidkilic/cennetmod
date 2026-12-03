@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "heavendimension:cloud_block"
+    },
+    {
+      "item": "heavendimension:cloud_block"
+    },
+    {
+      "item": "heavendimension:cloud_block"
+    },
+    {
+      "item": "heavendimension:cloud_block"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "result": {
+    "id": "heavendimension:cloud_bridge_orb",
+    "count": 1
+  }
+}

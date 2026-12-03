@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "heavendimension:crimson_stone_bricks"
+  },
+  "result": {
+    "id": "heavendimension:crimson_stone_brick_slab",
+    "count": 2
+  }
+}

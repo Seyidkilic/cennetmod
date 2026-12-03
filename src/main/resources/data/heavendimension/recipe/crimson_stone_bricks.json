@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SR",
+    "RS"
+  ],
+  "key": {
+    "S": {
+      "item": "heavendimension:heaven_stone"
+    },
+    "R": {
+      "item": "minecraft:red_nether_bricks"
+    }
+  },
+  "result": {
+    "id": "heavendimension:crimson_stone_bricks",
+    "count": 4
+  }
+}

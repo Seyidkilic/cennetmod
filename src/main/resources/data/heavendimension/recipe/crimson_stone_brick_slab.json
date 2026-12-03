@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "heavendimension:crimson_stone_bricks"
+    }
+  },
+  "result": {
+    "id": "heavendimension:crimson_stone_brick_slab",
+    "count": 6
+  }
+}

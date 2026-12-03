@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GCG",
+    "C C",
+    "GCG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "heavendimension:celestite_crystal"
+    }
+  },
+  "result": {
+    "id": "heavendimension:celestite_ingot",
+    "count": 1
+  }
+}

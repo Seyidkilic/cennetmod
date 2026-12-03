@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "heavendimension:block/turquoise_slab"
+    },
+    "type=top": {
+      "model": "heavendimension:block/turquoise_slab_top"
+    },
+    "type=double": {
+      "model": "heavendimension:block/turquoise_planks"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "heavendimension:turquoise_planks"
+    }
+  },
+  "result": {
+    "id": "heavendimension:turquoise_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "heavendimension:heaven_stone",
+    "heavendimension:crimson_stone_bricks",
+    "heavendimension:cracked_crimson_stone_bricks",
+    "heavendimension:weathered_crimson_stone_bricks",
+    "heavendimension:chiseled_crimson_stone_bricks",
+    "heavendimension:crimson_stone_brick_slab",
+    "heavendimension:crimson_stone_brick_stairs",
+    "heavendimension:crimson_stone_brick_wall",
+    "heavendimension:crimson_tower_lamp",
+    "heavendimension:crimson_tower_core",
+    "heavendimension:celestite_ore",
+    "heavendimension:celestite_block"
+  ]
+}

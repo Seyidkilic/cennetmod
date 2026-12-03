@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "heavendimension:block/turquoise_log_top",
+    "side": "heavendimension:block/turquoise_log"
+  }
+}

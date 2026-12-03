@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.kyzanaa.heavendimensionon.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"BlockBehaviourMixin",
+		"ExampleMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

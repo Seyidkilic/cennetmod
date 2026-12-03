@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "heavendimension:blocks/crimson_stone_brick_wall",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "heavendimension:crimson_stone_brick_wall"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

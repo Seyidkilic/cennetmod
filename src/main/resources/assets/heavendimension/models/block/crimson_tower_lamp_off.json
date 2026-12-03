@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "heavendimension:block/crimson_tower_lamp_off"
+  }
+}

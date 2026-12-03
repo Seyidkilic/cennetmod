@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "heavendimension",
+	"version": "1.0.0",
+	"name": "Heaven Dimension",
+	"description": "Adds the Heaven dimension: floating islands, turquoise wood, cloud sheep, light deer, heaven birds, a cloud bridge orb and a height-based pink sky with a rainbow.",
+	"authors": [
+		"Kyzanaa"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/heavendimension/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.kyzanaa.heavendimensionon.HeavenDimension"
+		],
+		"client": [
+			"com.kyzanaa.heavendimensionon.client.HeavenDimensionClient"
+		]
+	},
+	"mixins": [
+		"heavendimension.mixins.json",
+		{
+			"config": "heavendimension.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "heavendimension:celestite_block"
+    }
+  ],
+  "result": {
+    "id": "heavendimension:celestite_crystal",
+    "count": 9
+  }
+}

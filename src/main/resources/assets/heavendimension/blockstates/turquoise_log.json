@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "heavendimension:block/turquoise_log"
+    },
+    "axis=z": {
+      "model": "heavendimension:block/turquoise_log_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "heavendimension:block/turquoise_log_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

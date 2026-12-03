@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "heavendimension:block/crimson_stone_brick_slab"
+    },
+    "type=top": {
+      "model": "heavendimension:block/crimson_stone_brick_slab_top"
+    },
+    "type=double": {
+      "model": "heavendimension:block/crimson_stone_bricks"
+    }
+  }
+}
