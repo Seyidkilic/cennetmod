@@ -51,3 +51,5 @@ local.properties
 *.key
 *.jks
 *.p12
+
+CLAUDE.md
